@@ -1,0 +1,35 @@
+# activity 1
+
+print("enter your name")
+name = input()
+
+print("enter your age")
+age = int(input())
+print(type(age))
+
+
+
+
+print("hello, " + name + " you are" + str(age) + " years old")
+
+#activity 2
+
+print("enter the first number please")
+num1 = int(input())
+
+print("please enter your second number")
+num2 = int(input())
+num3 = num1 * num2
+
+print( "your final number is" , num3)
+
+#activity 6
+print("please enter the product name")
+product_name = input()
+print("enter price")
+price = float(input())
+print("enter quantity")
+quantity = int(input())
+
+total_price = price * quantity
+print("you have purchased " , quantity , "of" , product_name , "so your total price is" , total_price )
